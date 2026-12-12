@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-devto-ai-top-articles": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "furkan_orbeyi/devto-ai-top-articles"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
+      }
+    }
+  }
+}
